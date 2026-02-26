@@ -78,7 +78,7 @@ export default function ProtocolsPage() {
 
                                     <div className="w-32 h-12 bg-white/[0.02] rounded-lg p-1">
                                         <ResponsiveContainer width="100%" height="100%">
-                                            <AreaChart data={protocol.spark.map((v, i) => ({ v, i }))}>
+                                            <AreaChart data={protocol.spark.map((v: number, i: number) => ({ v, i }))}>
                                                 <Area type="monotone" dataKey="v" stroke={protocol.rugScore > 50 ? '#ff3c6e' : '#00ff88'} fillOpacity={0.2} fill={protocol.rugScore > 50 ? '#ff3c6e' : '#00ff88'} strokeWidth={2} isAnimationActive={false} />
                                             </AreaChart>
                                         </ResponsiveContainer>
